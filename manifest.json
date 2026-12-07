@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "xCloud Region Switcher (No Ping Loss)",
+  "version": "1.0",
+  "description": "Spoofs region headers for Xbox Cloud Gaming without routing video traffic through a VPN.",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": [
+    "declarativeNetRequest",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.xbox.com/*",
+    "*://*.xboxlive.com/*",
+    "*://*.gamepass.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  }
+}

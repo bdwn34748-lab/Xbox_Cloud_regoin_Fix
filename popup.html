@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 220px; font-family: sans-serif; padding: 12px; background: #1a1a1a; color: #fff; }
+    select, button { width: 100%; padding: 8px; margin-top: 8px; border-radius: 4px; border: none; }
+    button { background: #107c10; color: white; font-weight: bold; cursor: pointer; }
+    button:hover { background: #0e6b0e; }
+    #status { margin-top: 8px; font-size: 12px; color: #aaa; }
+  </style>
+</head>
+<body>
+  <strong>Select xCloud Region</strong>
+  <select id="regionSelect">
+    <option value="">Disabled (Default IP)</option>
+    <option value="185.86.151.11">Europe (UK - London)</option>
+    <option value="185.220.101.1">Europe (Germany - Frankfurt)</option>
+    <option value="149.154.167.91">Europe (Netherlands)</option>
+    <option value="13.107.21.200">US East (Virginia)</option>
+    <option value="20.42.65.92">Asia (Japan - Tokyo)</option>
+    <option value="13.70.65.134">Australia (Sydney)</option>
+    <option value="20.195.45.10">Middle East (UAE - Experimental)</option>
+  </select>
+  <button id="saveBtn">Apply & Reload</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
